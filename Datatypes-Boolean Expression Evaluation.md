@@ -29,5 +29,6 @@ print("d:", d)
 
 ## Output
 <img width="535" height="112" alt="image" src="https://github.com/user-attachments/assets/35918495-4dcd-4306-999f-05d0e9c51f33" />
+
 ## Result
 Thus the Given Program is Successfully Done 
